@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ENG. Omar Mazen | مهندس طاقة متجددة وصانع محتوى</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07182E;--line:#1F4570;--text:#E8EEF4;--muted:#8FA8C2;--sun:#FFB627;--cyan:#3DDBD9;--panel:#0C2342;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;color:var(--text);font:17px/1.9 "IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;background-color:var(--bg);
+background-image:linear-gradient(rgba(61,219,217,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(61,219,217,.06) 1px,transparent 1px);background-size:32px 32px}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",Consolas,monospace;direction:ltr;unicode-bidi:isolate}
+header{padding:44px 0 8px}
+h1{font-size:clamp(34px,9.5vw,84px);line-height:1.1;margin:0;font-weight:700}
+.sub{color:var(--muted);font-size:19px;margin:8px 0 0}
+.rig{margin-top:28px;border:1px solid var(--line);background:var(--panel);position:relative}
+.rig::before,.rig::after,.frame::before,.frame::after{content:"";position:absolute;width:12px;height:12px;border:2px solid var(--cyan)}
+.rig::before,.frame::before{top:-2px;right:-2px;border-left:0;border-bottom:0}
+.rig::after,.frame::after{bottom:-2px;left:-2px;border-right:0;border-top:0}
+svg{display:block;width:100%;height:auto}
+.read{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.read div{padding:12px 14px;border-inline-start:1px solid var(--line)}
+.read div:first-child{border-inline-start:0}
+.read small{display:block;color:var(--muted);font-size:13px;line-height:1.4}
+.read b{font-size:clamp(18px,5vw,28px);color:var(--sun);font-weight:500}
+.ctl{display:flex;gap:14px;align-items:center;padding:14px;border-top:1px solid var(--line)}
+.ctl button{flex:none;font:600 15px inherit;font-family:inherit;color:#07182E;background:var(--sun);border:0;padding:8px 16px;cursor:pointer}
+input[type=range]{flex:1;accent-color:var(--sun);direction:ltr;height:32px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.hint{color:var(--muted);font-size:14px;margin:10px 0 0}
+section{padding:56px 0 0}
+.tag{color:var(--cyan);font-size:14px;margin:0}
+h2{font-size:30px;margin:0 0 12px}
+.frame{position:relative;border:1px solid var(--line);padding:20px;background:rgba(12,35,66,.7)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.chips li{border:1px solid var(--cyan);padding:6px 16px;color:var(--text)}
+.chips li::before{content:"";display:inline-block;width:8px;height:8px;margin-inline-end:10px;background:var(--cyan);border-radius:50%}
+.out{display:grid;gap:14px}
+@media(min-width:680px){.out{grid-template-columns:repeat(3,1fr)}}
+.ch{display:flex;flex-direction:column;gap:6px;min-height:210px;padding:16px;border:1px solid var(--line);background:var(--panel);color:var(--text);text-decoration:none}
+.ch:hover{border-color:var(--sun)}
+.ch b{font-size:20px}
+.ch span{color:var(--muted);font-size:15px;line-height:1.7}
+.ch em{margin-top:auto;font-style:normal;color:var(--sun);font-weight:600;font-size:15px}
+.wave{height:34px;width:100%}
+.wave path{fill:none;stroke:var(--cyan);stroke-width:2;stroke-dasharray:6 6;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.sw{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.sw button{width:84px;height:44px;border:2px solid var(--cyan);background:transparent;border-radius:22px;position:relative;cursor:pointer;padding:0}
+.sw button i{position:absolute;top:5px;inset-inline-start:6px;width:30px;height:30px;border-radius:50%;background:var(--muted);transition:inset-inline-start .25s,background .25s}
+.sw button[aria-checked=true] i{inset-inline-start:46px;background:var(--sun)}
+.led{width:18px;height:18px;border-radius:50%;background:#2a3b52;transition:.3s}
+.on .led{background:var(--sun);box-shadow:0 0 22px 6px rgba(255,182,39,.7)}
+.go{display:none;margin-top:16px;padding:12px 26px;background:var(--sun);color:#07182E;font-weight:700;text-decoration:none}
+.on .go{display:inline-block}
+footer{padding:48px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+@media(prefers-reduced-motion:reduce){.wave path{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="tag mono">SYSTEM ONLINE</p>
+  <h1 dir="ltr" style="text-align:right">ENG. Omar Mazen</h1>
+  <p class="sub">مهندس طاقة متجددة، ووجه إعلامي لجامعة عمان العربية.</p>
+  <div class="rig">
+    <svg viewBox="0 0 600 300" role="img" aria-label="محاكاة لوح شمسي يتبع الشمس خلال اليوم">
+      <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop id="s1" offset="0" stop-color="#07182E"/><stop id="s2" offset="1" stop-color="#0C2342"/></linearGradient></defs>
+      <rect width="600" height="300" fill="url(#sk)"/>
+      <path d="M60 260A240 220 0 0 1 540 260" fill="none" stroke="#3DDBD9" stroke-opacity=".35" stroke-dasharray="4 8"/>
+      <g id="sun"><circle r="34" fill="#FFB627" opacity=".18"/><circle r="18" fill="#FFB627"/></g>
+      <rect y="260" width="600" height="40" fill="#061225"/><path d="M0 260H600" stroke="#1F4570"/>
+      <rect x="296" y="228" width="8" height="34" fill="#8FA8C2"/>
+      <g id="pn" transform="translate(300 226)"><rect x="-58" y="-7" width="116" height="14" fill="#1b4f86" stroke="#3DDBD9" stroke-width="2"/><path d="M-19 -7V7M19 -7V7" stroke="#3DDBD9" stroke-opacity=".7"/></g>
+      <g id="ch" transform="translate(20 20)" class="mono"><rect width="170" height="70" fill="#07182E" fill-opacity=".7" stroke="#1F4570"/><path id="cv" fill="none" stroke="#FFB627" stroke-width="2"/><circle id="cm" r="4" fill="#3DDBD9"/></g>
+    </svg>
+    <div class="read mono"><div><small dir="rtl">الوقت</small><b id="rt">12:00</b></div><div><small dir="rtl">القدرة</small><b id="rp">0 kW</b></div><div><small dir="rtl">الطاقة المخزّنة</small><b id="re">0 kWh</b></div></div>
+    <div class="ctl"><button id="pl" type="button">شغّل اليوم</button><input id="tm" type="range" min="5" max="19" step="0.05" value="12" aria-label="وقت اليوم"></div>
+  </div>
+  <p class="hint">حرّك الشريط وشوف اللوح كيف بيتبع الشمس. هاي محاكاة مبسّطة.</p>
+</header>
+
+<section>
+  <p class="tag mono">MODULE: GENERATE</p><h2>عني</h2>
+  <div class="frame"><p style="margin:0;max-width:34em">طالب هندسة الطاقة المتجددة، مهتم بالتكنولوجيا والإعلام وصناعة المحتوى. أمتلك خبرة في إدارة الفرق وتنظيم الفعاليات والعمل الإعلامي، وأسعى دائمًا لتطوير مهاراتي وخوض تجارب جديدة تجمع بين الإبداع والتكنولوجيا.</p></div>
+</section>
+
+<section>
+  <p class="tag mono">MODULE: STORE</p><h2>مهاراتي</h2>
+  <ul class="chips"><li>Content Creation</li><li>Social Media Management</li><li>Scriptwriting</li><li>Creative Thinking</li><li>Event Coverage</li><li>Photography &amp; Videography</li><li>Team Management</li><li>Event Organization</li><li>Communication Skills</li><li>Leadership</li></ul>
+</section>
+
+<section>
+  <p class="tag mono">MODULE: OUTPUT</p><h2>أعمالي</h2>
+  <h3 style="margin:8px 0 4px">أربع سنين استغلها صح</h3>
+  <p class="hint" style="margin:0 0 12px">سلسلة عن مواضيع الجامعة بشكل عام.</p>
+  <div class="out" id="o1"></div>
+  <h3 style="margin:28px 0 12px">أعمال أخرى</h3>
+  <div class="out" id="o2"></div>
+  <p class="hint"><a href="https://www.instagram.com/1.its_omar/" target="_blank" rel="noopener" style="color:var(--cyan)">كل الفيديوهات على @1.its_omar</a></p>
+</section>
+
+<section>
+  <p class="tag mono">MODULE: CONNECT</p><h2>وصّل الدائرة</h2>
+  <div class="frame sw" id="cn">
+    <button id="sw" role="switch" aria-checked="false" aria-label="شغّل الدائرة"><i></i></button>
+    <span class="led" aria-hidden="true"></span>
+    <p style="margin:0;color:var(--muted)">شغّل المفتاح عشان نتواصل.</p>
+    <a class="go" href="https://www.instagram.com/1.its_omar/" target="_blank" rel="noopener">راسلني على @1.its_omar</a>
+  </div>
+</section>
+<footer>© ENG. Omar Mazen</footer>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},tm=$("tm"),PK=5.2,N=Math.PI;
+function pw(t){var a=(t-5)/14*N;return Math.max(0,PK*Math.pow(Math.sin(a),1.3))}
+var pts=[];for(var t=5;t<=19.01;t+=.25){pts.push([(t-5)/14*170,66-pw(t)/PK*58])}
+$("cv").setAttribute("d","M"+pts.map(function(p){return p[0].toFixed(1)+" "+p[1].toFixed(1)}).join("L"));
+function mix(a,b,k){return a.map(function(v,i){return Math.round(v+(b[i]-v)*k)})}
+function draw(t){
+  var a=(t-5)/14*N,s=Math.max(0,Math.sin(a)),k=Math.pow(s,.5);
+  var sx=300-240*Math.cos(a),sy=260-215*Math.sin(a);
+  $("sun").setAttribute("transform","translate("+sx.toFixed(1)+" "+sy.toFixed(1)+")");
+  $("pn").setAttribute("transform","translate(300 226) rotate("+((t-12)/7*70).toFixed(1)+")");
+  $("s1").setAttribute("stop-color","rgb("+mix([7,24,46],[38,110,180],k)+")");
+  $("s2").setAttribute("stop-color","rgb("+mix([12,35,66],[255,170,70],Math.pow(1-s,2)*k+.0)+")");
+  var p=pw(t),e=0;for(var x=5;x<t;x+=.05)e+=pw(x)*.05;
+  var h=Math.floor(t),m=Math.floor((t-h)*60);
+  $("rt").textContent=("0"+h).slice(-2)+":"+("0"+m).slice(-2);
+  $("rp").textContent=p.toFixed(1)+" kW";$("re").textContent=e.toFixed(1)+" kWh";
+  var q=(t-5)/14;$("cm").setAttribute("cx",(q*170).toFixed(1));$("cm").setAttribute("cy",(66-p/PK*58).toFixed(1));
+}
+var raf=0,playing=false;
+function step(){var v=parseFloat(tm.value)+.04;if(v>19){v=19;stop()}tm.value=v;draw(v);if(playing)raf=requestAnimationFrame(step)}
+function stop(){playing=false;cancelAnimationFrame(raf);$("pl").textContent="شغّل اليوم"}
+$("pl").onclick=function(){if(playing){stop();return}if(parseFloat(tm.value)>=19)tm.value=5;playing=true;this.textContent="إيقاف";raf=requestAnimationFrame(step)};
+tm.oninput=function(){if(playing)stop();draw(parseFloat(tm.value))};
+draw(12);
+$("sw").onclick=function(){var on=this.getAttribute("aria-checked")!=="true";this.setAttribute("aria-checked",on);$("cn").classList.toggle("on",on)};
+})();
+</script>
+<script>
+(function(){
+var W=["M0 17Q25 0 50 17T100 17T150 17T200 17","M0 17L25 4L50 30L75 4L100 30L125 4L150 30L175 4L200 17","M0 17H40V5H80V29H120V5H160V17H200"];
+function card(id,t,d,i){return '<a class="ch" href="https://www.instagram.com/reel/'+id+'/" target="_blank" rel="noopener"><svg class="wave" viewBox="0 0 200 34" preserveAspectRatio="none" aria-hidden="true"><path d="'+W[i%3]+'"/></svg><b>'+t+'</b><span>'+d+'</span><em>شاهد على إنستجرام</em></a>'}
+var S=["DeJ1x1fDBU1","DeZJeiJCarb","DeoZiOMjv3K","DetvrpalFHs","DfbxBJIjH6V"],O=["Ddv88AbFdo4","DcimqtTlDEM"],h="";
+S.forEach(function(id,i){h+=card(id,"الحلقة "+(i+1),"من سلسلة أربع سنين استغلها صح.",i)});
+document.getElementById("o1").innerHTML=h;h="";
+O.forEach(function(id,i){h+=card(id,"فيديو "+(i+1),"من شغلي على إنستجرام.",i)});
+document.getElementById("o2").innerHTML=h;
+})();
+</script>
+</body>
+</html>
